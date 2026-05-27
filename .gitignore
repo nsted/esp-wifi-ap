@@ -1,0 +1,11 @@
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+*.map
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
